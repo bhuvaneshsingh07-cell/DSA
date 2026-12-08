@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2057-smallest-index-with-equal-value](https://github.com/bhuvaneshsingh07-cell/DSA/tree/master/2057-smallest-index-with-equal-value) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/bhuvaneshsingh07-cell/DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/bhuvaneshsingh07-cell/DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2256-minimum-average-difference](https://github.com/bhuvaneshsingh07-cell/DSA/tree/master/2256-minimum-average-difference) |
 | [2418-sort-the-people](https://github.com/bhuvaneshsingh07-cell/DSA/tree/master/2418-sort-the-people) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/bhuvaneshsingh07-cell/DSA/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/bhuvaneshsingh07-cell/DSA/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0724-find-pivot-index](https://github.com/bhuvaneshsingh07-cell/DSA/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/bhuvaneshsingh07-cell/DSA/tree/master/1480-running-sum-of-1d-array) |
+| [2256-minimum-average-difference](https://github.com/bhuvaneshsingh07-cell/DSA/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/bhuvaneshsingh07-cell/DSA/tree/master/3903-smallest-stable-index-i) |
 ## Linked List
 |  |
