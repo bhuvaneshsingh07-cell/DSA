@@ -1,12 +1,10 @@
 # Definition for singly-linked list.
-# class ListNode:
+# class ListNode(object):
 #     def __init__(self, val=0, next=None):
 #         self.val = val
 #         self.next = next
-class Solution:
-    def middleNode(self, head: Optional[ListNode]) -> Optional[ListNode]:
-        self.head=head
-        self.next=next
+class Solution(object):
+    def middleNode(self, head):
         curr=head
         sum=0
         while curr!=None:
@@ -17,3 +15,4 @@ class Solution:
         for i in range(sum//2):
             curr=curr.next
         return curr
+       
